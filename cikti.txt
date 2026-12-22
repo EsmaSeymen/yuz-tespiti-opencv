@@ -1,0 +1,4 @@
+Tespit edilen yüz sayısı: 1
+Yüz 1: x=177, y=66, genişlik=95, yükseklik=95
+  Göz sayısı: 2
+Sonuç görüntüsü kaydedildi: cikti.jpg
